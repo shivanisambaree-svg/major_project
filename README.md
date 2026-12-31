@@ -1,9 +1,5 @@
 # Retail Analytics & AI-Powered Sales Forecasting System
 
-![Project Type](https://img.shields.io/badge/Project-Capstone-blue)
-![Domain](https://img.shields.io/badge/Domain-Retail%20Analytics%20%26%20AI-green)
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
-
 ## Project Overview
 
 Modern retail organizations collect massive amounts of sales data across multiple locations. This data holds immense potential for improving inventory management, identifying revenue opportunities, and predicting future sales trends.
@@ -71,16 +67,3 @@ retail-analytics-forecasting/
 3. Place `Retail_Sales_Data_Unlox.csv` inside the `data/` directory.
 
 ---
-
-## Acknowledgments & Credits
-
-This capstone project is provided by **Unlox Academy** (*RIVOQUIX Learning Private Limited*).
-
-- **Address:** Hustlehub Tech Park, Somasundarapalya Main Rd, adjacent 27th Main Road, Sector 2, HSR Layout, Karnataka 560102
-- **Website:** [www.unlox.com](https://www.unlox.com)
-- **Email:** Info_hr@unloxacademy.com
-- **Phone:** +91 91 083 21780
-- **Social:** @UnloxAcademy
-- **CIN:** U85500KA2025PTC204246
-
-© 2025 UnloxAcademy. All Rights Reserved.
